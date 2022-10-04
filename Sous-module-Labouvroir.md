@@ -7,4 +7,4 @@
 `git submodule update --rebase --remote`
 
 checklist: 
-- nouveaux tags? 
+- nouveaux tags? dans src>data>languages.ts 
