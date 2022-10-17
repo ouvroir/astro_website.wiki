@@ -7,4 +7,5 @@
 `git submodule update --rebase --remote`
 
 checklist: 
-- nouveaux tags? dans src>data>languages.ts 
+- nouveaux tags? update mapGenericToText dans src>data>languages.ts 
+- nouvelles pages? update mapGenericToSlug in src>data>languages.ts 
